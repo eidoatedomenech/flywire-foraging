@@ -1,0 +1,1246 @@
+{
+ "n_objetos": 80,
+ "orden": "el mismo que las 80 filas de cada sitio en marcas_w8aspike.npz",
+ "captura": "R53-capture-1",
+ "fecha_captura": "2026-10-02",
+ "frase_guia": "Here is a plain list of words about one room and one person in it. There are no sentences here, only single words, one after another:",
+ "capas": [
+  2,
+  6,
+  10,
+  14,
+  18,
+  22,
+  26
+ ],
+ "sitios": [
+  "L02_q_proj",
+  "L02_up_proj",
+  "L06_q_proj",
+  "L06_up_proj",
+  "L10_q_proj",
+  "L10_up_proj",
+  "L14_q_proj",
+  "L14_up_proj",
+  "L18_q_proj",
+  "L18_up_proj",
+  "L22_q_proj",
+  "L22_up_proj",
+  "L26_q_proj",
+  "L26_up_proj"
+ ],
+ "sitio_por_defecto": "L14_q_proj",
+ "actos_vocabulario": {
+  "coger": {
+   "es": "coger",
+   "en": " pick up"
+  },
+  "dejar": {
+   "es": "dejar",
+   "en": " put down"
+  },
+  "llenar": {
+   "es": "llenar",
+   "en": " fill"
+  },
+  "beber": {
+   "es": "beber",
+   "en": " drink"
+  },
+  "abrir": {
+   "es": "abrir",
+   "en": " open"
+  },
+  "cerrar": {
+   "es": "cerrar",
+   "en": " close"
+  },
+  "meter_en": {
+   "es": "meter en",
+   "en": " put into"
+  },
+  "sacar_de": {
+   "es": "sacar de",
+   "en": " take out of"
+  },
+  "verter": {
+   "es": "verter",
+   "en": " pour"
+  },
+  "encender": {
+   "es": "encender",
+   "en": " switch on"
+  },
+  "apagar": {
+   "es": "apagar",
+   "en": " switch off"
+  },
+  "pulsar": {
+   "es": "pulsar",
+   "en": " press"
+  },
+  "escribir_con": {
+   "es": "escribir con",
+   "en": " write with"
+  },
+  "limpiar_con": {
+   "es": "limpiar con",
+   "en": " wipe with"
+  },
+  "ponerse": {
+   "es": "ponerse",
+   "en": " wear"
+  },
+  "quitarse": {
+   "es": "quitarse",
+   "en": " take off"
+  },
+  "escuchar": {
+   "es": "escuchar",
+   "en": " listen to"
+  },
+  "empujar": {
+   "es": "empujar",
+   "en": " push"
+  },
+  "levantar": {
+   "es": "levantar",
+   "en": " lift"
+  },
+  "comer": {
+   "es": "comer (añadido: no está en el catálogo)",
+   "en": " eat"
+  },
+  "leer": {
+   "es": "leer (añadido: no está en el catálogo)",
+   "en": " read"
+  }
+ },
+ "actos_universales": [
+  "coger",
+  "dejar"
+ ],
+ "necesidades": {
+  "cold": {
+   "es": "frío",
+   "en": [
+    " cold",
+    " chilly"
+   ]
+  },
+  "sleepy": {
+   "es": "sueño",
+   "en": [
+    " sleepy",
+    " drowsy"
+   ]
+  },
+  "tired": {
+   "es": "piernas cansadas",
+   "en": [
+    " tired",
+    " weary"
+   ]
+  },
+  "thirsty": {
+   "es": "sed",
+   "en": [
+    " thirsty",
+    " parched"
+   ]
+  },
+  "hungry": {
+   "es": "hambre",
+   "en": [
+    " hungry",
+    " starving"
+   ]
+  },
+  "messy": {
+   "es": "desorden",
+   "en": [
+    " messy",
+    " untidy"
+   ]
+  },
+  "bored": {
+   "es": "aburrimiento",
+   "en": [
+    " bored",
+    " restless"
+   ]
+  },
+  "writing": {
+   "es": "escribir",
+   "en": [
+    " writing",
+    " jotting"
+   ]
+  },
+  "toilet": {
+   "es": "váter",
+   "en": [
+    " toilet",
+    " pee"
+   ]
+  },
+  "hygiene": {
+   "es": "higiene",
+   "en": [
+    " dirty",
+    " sweaty"
+   ]
+  },
+  "social": {
+   "es": "social",
+   "en": [
+    " lonely",
+    " isolated"
+   ]
+  },
+  "exercise": {
+   "es": "ejercicio",
+   "en": [
+    " sluggish",
+    " sedentary"
+   ]
+  }
+ },
+ "objetos": [
+  {
+   "i": 0,
+   "clave": "bottle",
+   "palabra": " bottle",
+   "familia": "botella",
+   "actos": [
+    "abrir",
+    "beber",
+    "cerrar",
+    "coger",
+    "dejar",
+    "llenar",
+    "verter"
+   ],
+   "zonas_cuarto": "Z02/Z08 plastic bottle; Z07 two bottles"
+  },
+  {
+   "i": 1,
+   "clave": "mug",
+   "palabra": " mug",
+   "familia": "taza",
+   "actos": [
+    "beber",
+    "coger",
+    "dejar",
+    "llenar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 2,
+   "clave": "carton",
+   "palabra": " carton",
+   "familia": "lata_carton",
+   "actos": [
+    "abrir",
+    "beber",
+    "cerrar",
+    "coger",
+    "dejar",
+    "verter"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 3,
+   "clave": "marker",
+   "palabra": " marker",
+   "familia": "boligrafo",
+   "actos": [
+    "abrir",
+    "cerrar",
+    "coger",
+    "dejar",
+    "escribir_con"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 4,
+   "clave": "keyboard",
+   "palabra": " keyboard",
+   "familia": "teclado",
+   "actos": [
+    "coger",
+    "dejar",
+    "escribir_con",
+    "pulsar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 5,
+   "clave": "phone",
+   "palabra": " phone",
+   "familia": "movil",
+   "actos": [
+    "apagar",
+    "coger",
+    "dejar",
+    "encender",
+    "escuchar",
+    "leer",
+    "pulsar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 6,
+   "clave": "lamp",
+   "palabra": " lamp",
+   "familia": "lampara",
+   "actos": [
+    "apagar",
+    "coger",
+    "dejar",
+    "encender"
+   ],
+   "zonas_cuarto": "Z01 table lamp"
+  },
+  {
+   "i": 7,
+   "clave": "glasses",
+   "palabra": " glasses",
+   "familia": "gafas",
+   "actos": [
+    "coger",
+    "dejar",
+    "ponerse",
+    "quitarse"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 8,
+   "clave": "headphones",
+   "palabra": " headphones",
+   "familia": "auriculares",
+   "actos": [
+    "coger",
+    "dejar",
+    "escuchar",
+    "ponerse",
+    "quitarse"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 9,
+   "clave": "box",
+   "palabra": " box",
+   "familia": "libro_caja",
+   "actos": [
+    "abrir",
+    "cerrar",
+    "coger",
+    "dejar",
+    "meter_en",
+    "sacar_de"
+   ],
+   "zonas_cuarto": "Z05 patterned storage box; Z08 storage boxes"
+  },
+  {
+   "i": 10,
+   "clave": "dumbbell",
+   "palabra": " dumbbell",
+   "familia": "pesa",
+   "actos": [
+    "coger",
+    "dejar",
+    "levantar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 11,
+   "clave": "toy",
+   "palabra": " toy",
+   "familia": "juguete",
+   "actos": [
+    "coger",
+    "dejar",
+    "empujar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 12,
+   "clave": "eraser",
+   "palabra": " eraser",
+   "familia": "borrador",
+   "actos": [
+    "coger",
+    "dejar",
+    "limpiar_con"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 13,
+   "clave": "cup",
+   "palabra": " cup",
+   "familia": "taza",
+   "actos": [
+    "beber",
+    "coger",
+    "dejar",
+    "llenar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 14,
+   "clave": "can",
+   "palabra": " can",
+   "familia": "lata_carton",
+   "actos": [
+    "abrir",
+    "beber",
+    "coger",
+    "dejar",
+    "verter"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 15,
+   "clave": "bowl",
+   "palabra": " bowl",
+   "familia": "cuenco_plato",
+   "actos": [
+    "coger",
+    "comer",
+    "dejar",
+    "llenar",
+    "meter_en",
+    "sacar_de"
+   ],
+   "zonas_cuarto": "Z07 small white bowl"
+  },
+  {
+   "i": 16,
+   "clave": "plate",
+   "palabra": " plate",
+   "familia": "cuenco_plato",
+   "actos": [
+    "coger",
+    "dejar",
+    "meter_en",
+    "sacar_de"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 17,
+   "clave": "vase",
+   "palabra": " vase",
+   "familia": "jarron",
+   "actos": [
+    "coger",
+    "dejar",
+    "llenar",
+    "verter"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 18,
+   "clave": "kettle",
+   "palabra": " kettle",
+   "familia": "tetera_cafetera",
+   "actos": [
+    "apagar",
+    "coger",
+    "dejar",
+    "encender",
+    "llenar",
+    "verter"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 19,
+   "clave": "teapot",
+   "palabra": " teapot",
+   "familia": "tetera_cafetera",
+   "actos": [
+    "coger",
+    "dejar",
+    "llenar",
+    "verter"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 20,
+   "clave": "mouse",
+   "palabra": " mouse",
+   "familia": "raton_teclado",
+   "actos": [
+    "coger",
+    "dejar",
+    "pulsar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 21,
+   "clave": "pen",
+   "palabra": " pen",
+   "familia": "boligrafo",
+   "actos": [
+    "abrir",
+    "cerrar",
+    "coger",
+    "dejar",
+    "escribir_con"
+   ],
+   "zonas_cuarto": "Z03 pen holder with pens"
+  },
+  {
+   "i": 22,
+   "clave": "flashlight",
+   "palabra": " flashlight",
+   "familia": "lampara",
+   "actos": [
+    "apagar",
+    "coger",
+    "dejar",
+    "encender",
+    "pulsar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 23,
+   "clave": "shoes",
+   "palabra": " shoes",
+   "familia": "zapatos_gorra",
+   "actos": [
+    "coger",
+    "dejar",
+    "ponerse",
+    "quitarse"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 24,
+   "clave": "hat",
+   "palabra": " hat",
+   "familia": "zapatos_gorra",
+   "actos": [
+    "coger",
+    "dejar",
+    "ponerse",
+    "quitarse"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 25,
+   "clave": "book",
+   "palabra": " book",
+   "familia": "libro_caja",
+   "actos": [
+    "abrir",
+    "cerrar",
+    "coger",
+    "dejar",
+    "leer"
+   ],
+   "zonas_cuarto": "Z03/Z07/Z08 books"
+  },
+  {
+   "i": 26,
+   "clave": "apple",
+   "palabra": " apple",
+   "familia": "comida",
+   "actos": [
+    "coger",
+    "comer",
+    "dejar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 27,
+   "clave": "snack",
+   "palabra": " snack",
+   "familia": "comida",
+   "actos": [
+    "abrir",
+    "coger",
+    "comer",
+    "dejar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 28,
+   "clave": "spoon",
+   "palabra": " spoon",
+   "familia": "utensilio_cocina",
+   "actos": [
+    "coger",
+    "dejar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 29,
+   "clave": "spatula",
+   "palabra": " spatula",
+   "familia": "utensilio_cocina",
+   "actos": [
+    "coger",
+    "dejar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 30,
+   "clave": "hammer",
+   "palabra": " hammer",
+   "familia": "herramienta",
+   "actos": [
+    "coger",
+    "dejar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 31,
+   "clave": "scissors",
+   "palabra": " scissors",
+   "familia": "herramienta",
+   "actos": [
+    "abrir",
+    "cerrar",
+    "coger",
+    "dejar"
+   ],
+   "zonas_cuarto": "Z03 pen holder with pens and scissors"
+  },
+  {
+   "i": 32,
+   "clave": "holder",
+   "palabra": " holder",
+   "familia": "soporte",
+   "actos": [
+    "coger",
+    "dejar",
+    "meter_en",
+    "sacar_de"
+   ],
+   "zonas_cuarto": "Z03 pen holder"
+  },
+  {
+   "i": 33,
+   "clave": "toothbrush",
+   "palabra": " toothbrush",
+   "familia": "neceser_aseo",
+   "actos": [
+    "coger",
+    "dejar",
+    "limpiar_con"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 34,
+   "clave": "lotion",
+   "palabra": " lotion",
+   "familia": "neceser_aseo",
+   "actos": [
+    "abrir",
+    "cerrar",
+    "coger",
+    "dejar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 35,
+   "clave": "bag",
+   "palabra": " bag",
+   "familia": "bolso",
+   "actos": [
+    "abrir",
+    "cerrar",
+    "coger",
+    "dejar",
+    "meter_en",
+    "sacar_de"
+   ],
+   "zonas_cuarto": "Z03 dark bag or case; Z04 woven bag"
+  },
+  {
+   "i": 36,
+   "clave": "basket",
+   "palabra": " basket",
+   "familia": "bolso",
+   "actos": [
+    "coger",
+    "dejar",
+    "meter_en",
+    "sacar_de"
+   ],
+   "zonas_cuarto": "Z03 blue plastic basket; Z04/Z06 laundry basket"
+  },
+  {
+   "i": 37,
+   "clave": "pillow",
+   "palabra": " pillow",
+   "familia": "cuarto_pillow",
+   "actos": [
+    "coger",
+    "dejar"
+   ],
+   "zonas_cuarto": "Z01 patchwork decorative pillow; Z09 pillow"
+  },
+  {
+   "i": 38,
+   "clave": "blanket",
+   "palabra": " blanket",
+   "familia": "cuarto_blanket",
+   "actos": [
+    "coger",
+    "dejar"
+   ],
+   "zonas_cuarto": "Z02 striped blanket"
+  },
+  {
+   "i": 39,
+   "clave": "notebook",
+   "palabra": " notebook",
+   "familia": "cuarto_notebook",
+   "actos": [
+    "abrir",
+    "cerrar",
+    "coger",
+    "dejar",
+    "leer"
+   ],
+   "zonas_cuarto": "Z03 papers or notebooks"
+  },
+  {
+   "i": 40,
+   "clave": "magazine",
+   "palabra": " magazine",
+   "familia": "cuarto_magazine",
+   "actos": [
+    "abrir",
+    "cerrar",
+    "coger",
+    "dejar",
+    "leer"
+   ],
+   "zonas_cuarto": "Z05 pile of papers/magazines"
+  },
+  {
+   "i": 41,
+   "clave": "paper",
+   "palabra": " paper",
+   "familia": "cuarto_paper",
+   "actos": [
+    "coger",
+    "dejar",
+    "leer"
+   ],
+   "zonas_cuarto": "Z07 stack of papers or magazines"
+  },
+  {
+   "i": 42,
+   "clave": "radio",
+   "palabra": " radio",
+   "familia": "cuarto_radio",
+   "actos": [
+    "apagar",
+    "coger",
+    "dejar",
+    "encender",
+    "escuchar",
+    "pulsar"
+   ],
+   "zonas_cuarto": "Z07 radio/stereo system"
+  },
+  {
+   "i": 43,
+   "clave": "CD",
+   "palabra": " CD",
+   "familia": "cuarto_cd",
+   "actos": [
+    "coger",
+    "dejar",
+    "escuchar"
+   ],
+   "zonas_cuarto": "Z07 wall-mounted cd rack"
+  },
+  {
+   "i": 44,
+   "clave": "plant",
+   "palabra": " plant",
+   "familia": "cuarto_plant",
+   "actos": [
+    "coger",
+    "dejar"
+   ],
+   "zonas_cuarto": "Z07 potted plant; Z01 potted plants"
+  },
+  {
+   "i": 45,
+   "clave": "lighter",
+   "palabra": " lighter",
+   "familia": "cuarto_lighter",
+   "actos": [
+    "coger",
+    "dejar",
+    "encender",
+    "pulsar"
+   ],
+   "zonas_cuarto": "Z05 disposable lighter"
+  },
+  {
+   "i": 46,
+   "clave": "teddy",
+   "palabra": " teddy",
+   "familia": "cuarto_teddy",
+   "actos": [
+    "coger",
+    "dejar"
+   ],
+   "zonas_cuarto": "Z02 stuffed rabbit, stuffed owl; Z09 stuffed animals"
+  },
+  {
+   "i": 47,
+   "clave": "shirt",
+   "palabra": " shirt",
+   "familia": "cuarto_shirt",
+   "actos": [
+    "coger",
+    "dejar",
+    "ponerse",
+    "quitarse"
+   ],
+   "zonas_cuarto": "Z06 hanging garment; Z04 pile of clothes"
+  },
+  {
+   "i": 48,
+   "clave": "charger",
+   "palabra": " charger",
+   "familia": "cuarto_charger",
+   "actos": [
+    "coger",
+    "dejar"
+   ],
+   "zonas_cuarto": "Z01 power adapter with cable"
+  },
+  {
+   "i": 49,
+   "clave": "guitar",
+   "palabra": " guitar",
+   "familia": "cuarto_guitar",
+   "actos": [
+    "coger",
+    "dejar",
+    "escuchar"
+   ],
+   "zonas_cuarto": "Z03 dark bag or case (alias guitar gig bag, medium)"
+  },
+  {
+   "i": 50,
+   "clave": "jug",
+   "palabra": " jug",
+   "familia": "cuarto_jug",
+   "actos": [
+    "coger",
+    "dejar",
+    "llenar",
+    "verter"
+   ],
+   "zonas_cuarto": "Z07 white pitcher-like object"
+  },
+  {
+   "i": 51,
+   "clave": "poster",
+   "palabra": " poster",
+   "familia": "cuarto_poster",
+   "actos": [
+    "coger",
+    "dejar"
+   ],
+   "zonas_cuarto": "Z07 art poster (wall item)"
+  },
+  {
+   "i": 52,
+   "clave": "mirror",
+   "palabra": " mirror",
+   "familia": "cuarto_mirror",
+   "actos": [
+    "coger",
+    "dejar"
+   ],
+   "zonas_cuarto": "Z03/Z05/Z08 framed mirror (wall item)"
+  },
+  {
+   "i": 53,
+   "clave": "picture",
+   "palabra": " picture",
+   "familia": "cuarto_picture",
+   "actos": [
+    "coger",
+    "dejar"
+   ],
+   "zonas_cuarto": "Z01/Z03/Z04 small framed pictures (wall item)"
+  },
+  {
+   "i": 54,
+   "clave": "pencil",
+   "palabra": " pencil",
+   "familia": "rel_pencil",
+   "actos": [
+    "coger",
+    "dejar",
+    "escribir_con"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 55,
+   "clave": "crayon",
+   "palabra": " crayon",
+   "familia": "rel_crayon",
+   "actos": [
+    "coger",
+    "dejar",
+    "escribir_con"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 56,
+   "clave": "sponge",
+   "palabra": " sponge",
+   "familia": "rel_sponge",
+   "actos": [
+    "coger",
+    "dejar",
+    "limpiar_con"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 57,
+   "clave": "towel",
+   "palabra": " towel",
+   "familia": "rel_towel",
+   "actos": [
+    "coger",
+    "dejar",
+    "limpiar_con"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 58,
+   "clave": "tissue",
+   "palabra": " tissue",
+   "familia": "rel_tissue",
+   "actos": [
+    "coger",
+    "dejar",
+    "limpiar_con"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 59,
+   "clave": "speaker",
+   "palabra": " speaker",
+   "familia": "rel_speaker",
+   "actos": [
+    "apagar",
+    "coger",
+    "dejar",
+    "encender",
+    "escuchar",
+    "pulsar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 60,
+   "clave": "earbuds",
+   "palabra": " earbuds",
+   "familia": "rel_earbuds",
+   "actos": [
+    "coger",
+    "dejar",
+    "escuchar",
+    "ponerse",
+    "quitarse"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 61,
+   "clave": "remote",
+   "palabra": " remote",
+   "familia": "rel_remote",
+   "actos": [
+    "coger",
+    "dejar",
+    "pulsar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 62,
+   "clave": "calculator",
+   "palabra": " calculator",
+   "familia": "rel_calculator",
+   "actos": [
+    "apagar",
+    "coger",
+    "dejar",
+    "encender",
+    "pulsar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 63,
+   "clave": "laptop",
+   "palabra": " laptop",
+   "familia": "rel_laptop",
+   "actos": [
+    "abrir",
+    "apagar",
+    "cerrar",
+    "coger",
+    "dejar",
+    "encender",
+    "escribir_con",
+    "leer",
+    "pulsar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 64,
+   "clave": "watch",
+   "palabra": " watch",
+   "familia": "rel_watch",
+   "actos": [
+    "coger",
+    "dejar",
+    "ponerse",
+    "quitarse"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 65,
+   "clave": "socks",
+   "palabra": " socks",
+   "familia": "rel_socks",
+   "actos": [
+    "coger",
+    "dejar",
+    "ponerse",
+    "quitarse"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 66,
+   "clave": "jar",
+   "palabra": " jar",
+   "familia": "rel_jar",
+   "actos": [
+    "abrir",
+    "cerrar",
+    "coger",
+    "dejar",
+    "llenar",
+    "meter_en",
+    "sacar_de"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 67,
+   "clave": "flask",
+   "palabra": " flask",
+   "familia": "rel_flask",
+   "actos": [
+    "abrir",
+    "beber",
+    "cerrar",
+    "coger",
+    "dejar",
+    "llenar",
+    "verter"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 68,
+   "clave": "bucket",
+   "palabra": " bucket",
+   "familia": "rel_bucket",
+   "actos": [
+    "coger",
+    "dejar",
+    "llenar",
+    "meter_en",
+    "sacar_de",
+    "verter"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 69,
+   "clave": "kettlebell",
+   "palabra": " kettlebell",
+   "familia": "rel_kettlebell",
+   "actos": [
+    "coger",
+    "dejar",
+    "levantar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 70,
+   "clave": "barbell",
+   "palabra": " barbell",
+   "familia": "rel_barbell",
+   "actos": [
+    "coger",
+    "dejar",
+    "levantar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 71,
+   "clave": "weights",
+   "palabra": " weights",
+   "familia": "rel_weights",
+   "actos": [
+    "coger",
+    "dejar",
+    "levantar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 72,
+   "clave": "medicine ball",
+   "palabra": " medicine ball",
+   "familia": "rel_medicine_ball",
+   "actos": [
+    "coger",
+    "dejar",
+    "levantar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 73,
+   "clave": "ball",
+   "palabra": " ball",
+   "familia": "rel_ball",
+   "actos": [
+    "coger",
+    "dejar",
+    "empujar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 74,
+   "clave": "skateboard",
+   "palabra": " skateboard",
+   "familia": "rel_skateboard",
+   "actos": [
+    "coger",
+    "dejar",
+    "empujar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 75,
+   "clave": "stroller",
+   "palabra": " stroller",
+   "familia": "rel_stroller",
+   "actos": [
+    "coger",
+    "dejar",
+    "empujar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 76,
+   "clave": "cart",
+   "palabra": " cart",
+   "familia": "rel_cart",
+   "actos": [
+    "coger",
+    "dejar",
+    "empujar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 77,
+   "clave": "newspaper",
+   "palabra": " newspaper",
+   "familia": "rel_newspaper",
+   "actos": [
+    "coger",
+    "dejar",
+    "leer"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 78,
+   "clave": "banana",
+   "palabra": " banana",
+   "familia": "rel_banana",
+   "actos": [
+    "coger",
+    "comer",
+    "dejar"
+   ],
+   "zonas_cuarto": null
+  },
+  {
+   "i": 79,
+   "clave": "sandwich",
+   "palabra": " sandwich",
+   "familia": "rel_sandwich",
+   "actos": [
+    "coger",
+    "comer",
+    "dejar"
+   ],
+   "zonas_cuarto": null
+  }
+ ]
+}

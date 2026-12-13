@@ -1,0 +1,44 @@
+{
+ "que_es": "Codigo disperso de celulas de Kenyon por objeto, calculado con el circuito REAL de FlyWire (ALPN->KC->APL).",
+ "circuito": {
+  "ALPN": 685,
+  "KC": 5177,
+  "APL": 2,
+  "sinapsis": 349281,
+  "PN_activadas_por_estimulo": 68
+ },
+ "brazos_publicados": [
+  "R",
+  "P"
+ ],
+ "brazos_no_publicados": [
+  "S",
+  "A"
+ ],
+ "R": {
+  "frac_KC_activas": 0.07547,
+  "AUC_funcion": 0.5848,
+  "necesidad_aciertos": 17,
+  "necesidad_n": 50,
+  "KC_activas_medias": 390.7
+ },
+ "P": {
+  "frac_KC_activas": 0.02704,
+  "AUC_funcion": 0.9181,
+  "necesidad_aciertos": 31,
+  "necesidad_n": 50,
+  "KC_activas_medias": 140.0
+ },
+ "nulo": {
+  "AUC_media": 0.5,
+  "AUC_max": 0.5,
+  "p_AUC": 0.0547,
+  "necesidad_media": 0.1771,
+  "necesidad_max": 0.4,
+  "p_necesidad": 0.0299
+ },
+ "AVISO_NEGATIVO": "Los codigos agrupan por funcion por ENCIMA del azar pero NO alcanzan significacion: AUC 0,5848 frente a un nulo de 0,4843, p = 0,0547 con 200 permutaciones. Y una proyeccion aleatoria (brazo P) los supera con claridad: 0,9181. Lo que el cableado real aporta es la DISPERSION (7,55 % de celulas activas, dentro del 5-10 % de moscas reales), no la discriminacion. Fuente: mosca-lee-mi-cuarto-20261212/results/medidas.json",
+ "conectoma": "El conectoma de FlyWire NO se redistribuye. Aqui solo hay codigos derivados (80 x 5177 booleanos).",
+ "fuente": "mosca-lee-mi-cuarto-20261212/results/",
+ "fuente_AUC": "mosca-lee-mi-cuarto-20261212/results/medidas.json (metrica corregida)"
+}
